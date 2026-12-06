@@ -1,7 +1,7 @@
 # Review 4 — Improve — Group Business
 
 **Due:** Monday, December 7, 2026, 11:30 a.m. ET  
-**Project:** Campus Tutor Connect · **Status:** Improvement history documented; outside-team feedback, resulting change and reviewer retry **not yet completed**.
+**Project:** Campus Tutor Connect · **Status (December 6, 2026):** One classmate's initial Build A feedback is recorded and a local visual improvement is implemented; Build B feedback and the same-classmate retest remain pending.
 
 ## 1. Launch choice
 
@@ -14,14 +14,15 @@
 
 Both prototypes use fictional tutors and demo requests; no real tutor availability or booking is provided.
 
-## 2. Improvements already made from David's own feedback
+## 2. Design improvements from feedback
 
-These changes document genuine design evaluation but **do not fulfill the assignment's requirement for an outside-classmate feedback → change → same-classmate retry**.
+Earlier team-directed design changes and the newly reported classmate suggestion are recorded separately. The classmate's initial feedback led to a local visual improvement, but **the same-classmate retry is still required**.
 
 | Feedback source | Problem identified | Change and linked commit | Verification |
 | --- | --- | --- | --- |
-| David's visual comparison | A and B did not retain the same left sidebar as the Build A/B record, making page-to-page navigation inconsistent. | [A sidebar fix](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c) and [B sidebar fix](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3). | David subsequently reported menu navigation passed on A and B. |
-| David's visual review | Harsh light-to-dark contrast between the hero and page background. | [Harmonized dark-mode colors in shared A/B component](https://github.com/davidjimen2008-spec/is117-group-business/commit/3f6cf7bd9f5c77a9c18772c5dfa9bc44e2e638e7), introducing muted blue, slate and lavender. | Change committed; David has not yet reported checking the final deployed color adjustment. |
+| David's visual direction and Shakti's reported contrast revision | David identified inconsistent side navigation and supplied the layout, vibe and dynamic feel; Shakti revised color contrast (team-reported). | [A sidebar fix](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c), [B sidebar fix](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3), and [dark-mode color harmonization](https://github.com/davidjimen2008-spec/is117-group-business/commit/3f6cf7bd9f5c77a9c18772c5dfa9bc44e2e638e7). | David reported menu navigation passed on A and B. The commits do not identify individual authorship for every styling edit; final live contrast verification is not recorded. |
+| Outside-team classmate, reported via [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3#issuecomment-7453896800) (identity/date not supplied) | Tried Build A and reported a demo request remained after refresh; asked for a more interesting background with subtle but important visuals. Build B, status comprehension and version preference were not reported. | **Fix:** add subtle layered color accents to the shared A/B hero background; change is in the local working copy and awaits publish/retest. | Same classmate's retest has not happened. Do not mark the Improve stage complete until the result is recorded. |
+| David's expanded visual direction | The overall site felt bland and needed more motion and visual interest across pages. | Added a global ambient animated background, restrained hero/card/page transitions, elevated feature and document styling, and a custom home illustration, with reduced-motion support. | Local browser preview checked Home, Research and Build A; production build passed. Changes are not published yet. |
 
 **AI disclosure:** ChatGPT wrote and committed the implementation changes using the connected GitHub account in response to David's design direction; do not describe them as manually coded without supporting work.
 
@@ -54,8 +55,8 @@ Ask them to try both A and B and comment in issue #3 with the date, what they ac
 
 | Team member | GitHub | Evidence-backed contribution | Improve-stage review still needed |
 | --- | --- | --- | --- |
-| David Jimenez | [@davidjimen2008-spec](https://github.com/davidjimen2008-spec) | Selected A; identified sidebar inconsistency and color-contrast issue; requested design fixes; reported 18 passing checks. AI-assisted code changes were committed through the linked account. | Confirm final color check, review Shakti's actual work, record a response to classmate feedback and recheck the change. |
-| Shakti Anandkumar | [@Shakti2008](https://github.com/Shakti2008) | [Committed original research](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and participated in AI-assisted earlier research review/citation correction. | Review the new prototype and David's checks; record any code/design/testing improvements she personally performs. No Improve-stage work is claimed yet. |
+| David Jimenez | [@davidjimen2008-spec](https://github.com/davidjimen2008-spec) | Team-reported: contributed about half of the “creating evidence” portion, shaped the layout and overall vibe/dynamic feel, selected A, and reported 18 passing checks. AI-assisted code changes were committed through the linked account. | Publish the feedback-driven visual refinement and record the same peer's retest. |
+| Shakti Anandkumar | [@Shakti2008](https://github.com/Shakti2008) | Repository evidence: [committed original research](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and participated in documented AI-assisted research review/citation correction. Team-reported: revised color contrast. | Record any additional prototype review or testing only if performed; the outside-team feedback and retry are not yet documented. |
 
 **Setup:** VitePress site with a shared Vue component in `docs/.vitepress/theme/components/TutorFlow.vue`. Run `npm install` followed by `npm run docs:dev` locally or `npm run docs:build` to check compilation. The `main` branch triggers GitHub Pages through GitHub Actions.
 

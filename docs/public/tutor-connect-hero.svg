@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <title>Campus Tutor Connect sample tutor cards</title>
+  <desc>A colorful illustration of a tutor profile and pending sample session request.</desc>
+  <defs>
+    <linearGradient id="glow" x1="58" y1="30" x2="492" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B9AFB" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#66D3B4" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="170" y1="116" x2="244" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8E8CF5"/>
+      <stop offset="1" stop-color="#6ACDB4"/>
+    </linearGradient>
+    <filter id="shadow" x="76" y="58" width="428" height="344" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.16 0 0 0 0 0.2 0 0 0 0 0.38 0 0 0 0.16 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <circle cx="280" cy="220" r="188" fill="url(#glow)"/>
+  <circle cx="432" cy="92" r="15" fill="#F4C96B"/>
+  <circle cx="104" cy="306" r="10" fill="#69CDB2"/>
+  <path d="M92 195c-20-64 24-128 84-133" stroke="#8E8CF5" stroke-linecap="round" stroke-width="3" stroke-dasharray="4 11" opacity=".8"/>
+  <path d="M434 276c28 53 5 102-38 119" stroke="#59BFA2" stroke-linecap="round" stroke-width="3" stroke-dasharray="4 11" opacity=".8"/>
+  <g filter="url(#shadow)">
+    <rect x="124" y="91" width="312" height="248" rx="28" fill="#fff"/>
+    <rect x="145" y="112" width="55" height="8" rx="4" fill="#D9DDF0"/>
+    <circle cx="207" cy="166" r="38" fill="url(#avatar)"/>
+    <path d="M192 169c8-11 20-11 29 0" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="199" cy="156" r="3" fill="#fff"/>
+    <circle cx="216" cy="156" r="3" fill="#fff"/>
+    <rect x="260" y="138" width="116" height="13" rx="6.5" fill="#242B40"/>
+    <rect x="260" y="161" width="82" height="9" rx="4.5" fill="#8992A9"/>
+    <rect x="260" y="180" width="137" height="8" rx="4" fill="#C5CAD9"/>
+    <rect x="160" y="225" width="111" height="44" rx="13" fill="#F2F1FF"/>
+    <rect x="283" y="225" width="131" height="44" rx="13" fill="#E9F8F3"/>
+    <circle cx="179" cy="247" r="7" fill="#8E8CF5"/>
+    <rect x="194" y="241" width="58" height="7" rx="3.5" fill="#6F7198"/>
+    <rect x="194" y="253" width="42" height="6" rx="3" fill="#B4B6D1"/>
+    <circle cx="302" cy="247" r="7" fill="#59BFA2"/>
+    <rect x="317" y="241" width="75" height="7" rx="3.5" fill="#547B70"/>
+    <rect x="317" y="253" width="49" height="6" rx="3" fill="#9DBEB3"/>
+    <rect x="160" y="291" width="254" height="28" rx="14" fill="#405FD4"/>
+    <circle cx="179" cy="305" r="5" fill="#B9F0DC"/>
+    <rect x="193" y="301" width="118" height="7" rx="3.5" fill="#fff"/>
+  </g>
+  <g transform="rotate(7 420 317)">
+    <rect x="389" y="288" width="91" height="62" rx="15" fill="#F9D887"/>
+    <path d="M411 319h46M411 331h29" stroke="#795E32" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

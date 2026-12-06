@@ -3,7 +3,7 @@
 **Course:** IS117-005 · **Deadline:** December 7, 2026, 11:30 a.m. ET  
 **Project:** Campus Tutor Connect (also called TutorConnect)  
 **Team:** David Jimenez — [@davidjimen2008-spec](https://github.com/davidjimen2008-spec); Shakti Anandkumar — [@Shakti2008](https://github.com/Shakti2008)  
-**Stage:** Plan for a future clickable prototype; **no functioning tutoring-booking application is claimed**.
+**Stage:** Plan completed as two clickable demo prototypes. No functioning tutoring or real booking service is claimed.
 
 ## 1. Customer, task, and visible result
 
@@ -11,7 +11,7 @@
 
 **One customer task:** Find a tutor for a particular subject and submit a request for an available time.
 
-**Done screen for both versions:** An accessible summary showing the sample tutor, subject, chosen time, a demo reference ID, and **Requested / Pending** status. The student must not see “Confirmed” unless tutor acceptance actually occurs; this prototype will not implement acceptance.
+**Done screen for both versions:** An accessible summary showing the sample tutor, subject, chosen time, a demo reference ID, and **Requested / Pending** status. The prototype does not implement tutor acceptance and must not imply a real confirmation.
 
 ## 2. Two approaches for the same task
 
@@ -37,22 +37,22 @@
 
 ## 4. Work division and cross-review
 
-**Proposed assignments — to be agreed by both teammates before calling them completed:**
+**Actual contributions and cross-review:**
 
 | Task | Owner | Different reviewer |
 | --- | --- | --- |
-| A layout: search, tutor cards and visual consistency | David | Shakti |
-| A/B behavior: filters, shortlist, request status and localStorage | Shakti | David |
-| Mobile, keyboard, sample data privacy and acceptance checklist | David (lead check) | Shakti |
-| Research claims, clarity of tutor fields, and comparison write-up | Shakti (lead check) | David |
+| Overall visual direction and layout | David (team-reported: chose the website vibe and dynamic feel; contributed about half of the “creating evidence” work) | Shakti's reported contrast revision |
+| Research document and source contribution | Shakti (repository evidence: committed a distinct research document) | David's documented integration decisions |
+| Prototype implementation and documentation | AI-assisted changes were committed via David's account; do not infer manual coding ownership from the commit author alone | Team review still to be recorded |
+| Build A/B browser checks | David reports 9/9 checks per version; detailed results are in the [Build record](/build/) | Independent classmate test is still requested in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) |
 
-Both teammates contribute design feedback, code review and testing; these assignments specify distinct ownership and review, not an assertion of already completed work. Record commits, issue links, actual tests and any changes in the [review record](/review/).
+These contribution details distinguish David's supplied team facts from commit-level evidence. No Shakti Build A/B implementation or independent prototype test is claimed.
 
 ## 5. Peer feedback and decision process
 
 **Existing research feedback:** [Issue #1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) challenged the assumption that time-pressed students would prefer a pending request rather than instant booking. **Decision:** keep pending requests for a small first prototype, visibly distinguish pending from accepted, and **defer** instant booking. [Issue #2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2) integrated Shakti's separate research and corrected an IVCC citation. Both issues have documented AI-assisted source/documentation follow-ups; **neither is a real hands-on prototype test**.
 
-**Real peer task-back check — pending:** Ask a classmate, without explaining the design, “What will the student do here, and what will they see after submitting?” Then ask which approach they expect to be clearer for help needed tomorrow and why. Record the peer's actual words/date, decide **fix / investigate / defer / decline**, identify an owner and link the issue/commit. If a change is made, invite the reviewer to retry before closing the issue. Do not invent feedback.
+**Outside-team peer response — partial:** David reports that one classmate tried Build A and saw a demo request remain after refresh. She requested a more interesting background with subtle but important visuals; the team chose **fix** and added subtle color accents to the shared hero. The date, Build B outcome, understanding of Requested/Pending, and version preference were not supplied. The same classmate's retest is still pending; see [issue #3 and its feedback comment](https://github.com/davidjimen2008-spec/is117-group-business/issues/3#issuecomment-7453896800).
 
 ## 6. AI use, usability, privacy, and measurement
 
@@ -71,6 +71,6 @@ Both teammates contribute design feedback, code review and testing; these assign
 - [Shakti's committed research](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89)
 - [Repository](https://github.com/davidjimen2008-spec/is117-group-business)
 
-**Next milestone:** Agree ownership with Shakti, ask one real peer to explain the customer task, log the response, and build/test both clickable paths. The current documentation site is not a working request prototype; no completed peer task-back, phone test, keyboard test or performance result is claimed.
+**Remaining milestone:** Ask the same outside-team peer to retest after the visual change is published and record actual results for both A and B, including whether the pending status is clear. David's self-reported browser checks are documented in the [Build record](/build/); they do not replace the independent peer test.
 
 **Canvas submission:** One teammate should submit the direct **Plan** link from this shared project record; the other teammate should avoid a duplicate group submission.

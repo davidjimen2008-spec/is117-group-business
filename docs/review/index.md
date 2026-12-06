@@ -1,6 +1,6 @@
 # Peer Review & Team Contributions
 
-**Status (Nov 16, 2026):** Team decisions accepted by David through his request to finalize and close the issues. Shakti's AI-assisted documentation/source retries and IVCC citation fix are recorded. No independent student hands-on prototype test or student interview is claimed.
+**Status (Dec 6, 2026):** Research issues #1 and #2 are resolved with linked documentation/source checks. David's reported A/B checks and the team's reported design contributions are recorded in the [Build](/build/) and [Improve](/improve/) records. One classmate's partial Build A feedback is now recorded; a complete A/B task test and same-reviewer retry are still pending in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3).
 
 ## Shared project
 
@@ -26,14 +26,24 @@
 
 | Issue | Peer feedback | Team decision and reasoning | Linked change | Verification performed | Reviewer retry / state |
 | --- | --- | --- | --- | --- | --- |
-| [#1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) | Shakti's AI-assisted critique: urgent students may prefer instant booking; clarify status and ask a neutral question. Not independent student verification. | Proposed: accept clarity improvements, defer instant booking until research. | [Research](/research/) and [decisions](/research/decisions), Nov 16 integration commits | Documentation consistency check; no prototype or independent source check | AI-assisted documentation retry recorded Nov 16; accepted and closed |
-| [#2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2) | Shakti's committed research, additional sources and persona comparison requested for integration. | Proposed: integrate, keep one official record, label unverified source details. | [Shakti's commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and Nov 16 integration commits | Compared submitted Markdown with shared record; original Clemson/IVCC pages not independently verified | AI-assisted source/documentation retry and corrected IVCC citation recorded Nov 16; accepted and closed |
+| [#1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) | Shakti's AI-assisted critique: urgent students may prefer instant booking; clarify status and ask a neutral question. Not independent student verification. | Accepted status clarity; deferred instant booking as an unvalidated future option. | [Research](/research/) and [decisions](/research/decisions), Nov 16 integration commits | Documentation consistency check; no prototype or independent student test | AI-assisted documentation retry recorded Nov 16; accepted and closed |
+| [#2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2) | Shakti's committed research, additional sources and persona comparison requested for integration. | Accepted her distinct contribution, corrected the IVCC reference, and retained evidence limits. | [Shakti's commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and Nov 16 integration commits | Compared submitted Markdown with shared record; original Clemson/IVCC pages not independently verified | AI-assisted source/documentation retry and corrected IVCC citation recorded Nov 16; accepted and closed |
+| [#3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) | David reports that one classmate tried A and saw a demo request persist after refresh; she asked for a more interesting background with subtle, important visuals. Date, B results, status understanding and preference not supplied. [Comment](https://github.com/davidjimen2008-spec/is117-group-business/issues/3#issuecomment-7453896800) | Fix: add subtle color accents to the shared hero background; ask the same classmate to retry once the change is published. | Local change in `docs/.vitepress/theme/components/TutorFlow.vue`; not yet published | Local `npm run docs:build` passed; same-classmate retest not performed | Remains open for Build B feedback and retest |
 
 Do **not** close an accepted feedback issue until the change is linked, the verification is documented and the reviewer retries. If no peer feedback arrives, record the review request and contact the instructor.
 
-## Nov 16 integration update
+## Build and Improve contribution record — December 6, 2026
 
-The team record now links Shakti's [actual commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and [research page](/research/shakti-contribution). The official name remains Campus Tutor Connect, with TutorConnect treated as a working abbreviation pending team approval. AI-assisted editorial changes and a documentation consistency check were performed in response to [issue #1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) and [issue #2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2). **Shakti's reviewer retry, independent original-source check and David's personal approval are not yet recorded.**
+| Member | Reported / repository-supported contribution | Testing and review evidence |
+| --- | --- | --- |
+| David Jimenez — [@davidjimen2008-spec](https://github.com/davidjimen2008-spec) | David reports contributing about half of the “creating evidence” portion, shaping the layout, and choosing the site's vibe and dynamic feel. The connected-account history records AI-assisted prototype and documentation commits; commit authorship alone does not establish who manually wrote each line. | David reports 9/9 checks on each version, including refresh persistence and phone usability; details and limits are in the [Build record](/build/). |
+| Shakti Anandkumar — [@Shakti2008](https://github.com/Shakti2008) | Repository history verifies her [distinct research contribution](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89). David reports that Shakti revised color contrast; individual styling edits are not separately attributed by commit history. | Her AI-assisted research/documentation review and citation correction are recorded in [issues #1 and #2](https://github.com/davidjimen2008-spec/is117-group-business/issues). No A/B prototype test or Improve-stage retry is claimed. |
+
+These design-contribution details were supplied by David and are labeled as team-reported where the commit history does not independently attribute the work.
+
+## Initial integration update — November 16 (superseded by the final resolution below)
+
+The team record links Shakti's [actual commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and [research page](/research/shakti-contribution). At this point in the timeline, AI-assisted editorial changes and a documentation consistency check had been recorded for [issue #1](https://github.com/davidjimen2008-spec/is117-group-business/issues/1) and [issue #2](https://github.com/davidjimen2008-spec/is117-group-business/issues/2); the later retry and approval are recorded below.
 
 ## Final resolution — November 16, 2026
 
