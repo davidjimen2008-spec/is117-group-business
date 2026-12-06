@@ -183,6 +183,12 @@ body {
   .home-outline a:focus-visible {
     color: var(--vp-c-brand-1);
   }
+
+  .home-outline a:focus-visible {
+    outline: 3px solid var(--vp-c-brand-1);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
 }
 
 .VPDoc .container {

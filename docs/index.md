@@ -36,7 +36,7 @@ features:
 
 ## Project status
 
-Clickable A/B demo prototypes are available. Tutor profiles and times are fictional; requests remain **Requested / Pending** and are stored only in the visitor's browser. There is no live tutor service, server-side booking, or real confirmation.
+**As of December 6, 2026:** Clickable A/B demo prototypes are available. Tutor profiles and times are fictional; requests remain **Requested / Pending** and are stored only in the visitor's browser. There is no live tutor service, server-side booking, or real confirmation.
 
 ## Assignment records
 
