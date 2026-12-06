@@ -16,15 +16,33 @@ Both versions use one shared Vue component, the same fictional dataset and JavaS
 
 | Check from plan | What should happen | Result/evidence |
 | --- | --- | --- |
-| Select Calculus in A or B | Only fictional Calculus tutor cards appear | **Implementation present; not independently tested** |
-| Choose tutor and time | A sample tutor's offered times are selectable | **Implementation present; not independently tested** |
-| Submit without a time | Validation warning appears, not a success receipt | **Implementation present; not independently tested** |
-| Submit with a selected time | Reference and Requested / Pending receipt shown | **Implementation present; not independently tested** |
-| Refresh in same browser | Same reference can be found in My Demo Requests | **Implemented with localStorage; real-browser check pending** |
+| Select Calculus in A or B | Only fictional Calculus tutor cards appear | **David: passed A and B; outside-team test pending** |
+| Choose tutor and time | A sample tutor's offered times are selectable | **David: passed A and B; outside-team test pending** |
+| Submit without a time | Validation warning appears, not a success receipt | **David: passed A and B; outside-team test pending** |
+| Submit with a selected time | Reference and Requested / Pending receipt shown | **David: passed A and B; outside-team test pending** |
+| Refresh in same browser | Same reference can be found in My Demo Requests | **David: passed A and B after refresh** |
 | Clear sample records | Stored demo requests are cleared | **Implementation present; check pending** |
-| Keyboard: Tab, Shift+Tab, Enter, Space | Filters, tutor cards, slots and request usable with visible focus | **Designed for accessibility; hands-on check pending** |
-| Phone-size screen | Responsive cards and form usable without sideways scrolling | **Responsive CSS implemented; device check pending** |
+| Keyboard: Tab, Shift+Tab, Enter, Space | Filters, tutor cards, slots and request usable with visible focus | **David: Tab and Enter passed A and B; other keys not reported** |
+| Phone-size screen | Responsive cards and form usable without sideways scrolling | **David: phone check passed A and B; device unspecified** |
 | Outside-team student test | A real participant completes same task in both builds | **Not yet completed** |
+
+## David's hands-on verification — December 6, 2026
+
+David reported the following personal browser checks. These are self-reported results, not an independent outside-team test.
+
+| Check | Build A | Build B |
+| --- | --- | --- |
+| Calculus filter | Passed | Passed |
+| Tutor and time selection | Passed | Passed |
+| Create demo request | Passed | Passed |
+| Reference appears | Passed | Passed |
+| Same reference after refresh | Passed | Passed |
+| Missing-time validation | Passed | Passed |
+| Phone usability | Passed | Passed |
+| Tab and Enter navigation | Passed | Passed |
+| Shared navigation menu | Passed | Passed |
+
+**Result: 9/9 per version (18/18 total).** Device details, clear-storage test, completion times and outside-team feedback were not supplied. David also identified inconsistent sidebar navigation and requested that both prototypes retain the shared project menu; AI-assisted fixes were committed in [A](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c) and [B](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3). His reported navigation checks passed in both versions.
 
 ## Comparison and proposed launch choice
 
@@ -54,7 +72,7 @@ Both versions use one shared Vue component, the same fictional dataset and JavaS
 - **After reload: same reference found?** Not tested
 - **Did tester understand Pending does not mean Confirmed?** Not tested
 - **Which did tester prefer and why?** Awaiting actual answer
-- **Keyboard and mobile checks / device:** Not recorded
+- **Keyboard and mobile checks / device:** David reported Tab/Enter and phone checks passed in both; outside-team results and device details pending
 - **Feedback decision (fix, investigate, defer, decline), owner, issue, commit, reviewer retry:** To be recorded if feedback warrants a change
 
 ### Existing research feedback carried forward
