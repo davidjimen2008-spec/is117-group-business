@@ -53,7 +53,7 @@ David reported the following personal browser checks. These are self-reported re
 | Scope | Narrow direct filter | Extra selection and sample ordering rule |
 | Reused code | Same tutor data, selection, requests, history | Same tutor data, selection, requests, history |
 
-**Provisional launch choice: A.** It is more direct, keeps subject filtering visible and minimizes unsupported assumptions about automated matching. This is a **team design rationale, not a tested user preference**. Keep this decision provisional until a real outside-team test is documented.
+**David's preferred launch choice: A (confirmed December 6).** I preferred Version A because its search-first approach allows students to find tutors directly without completing additional steps. Both versions passed my functionality tests, but Version A provides a simpler and more straightforward experience. This is David's personal preference; outside-team feedback and Shakti's agreement remain pending.
 
 ## Division of work and disclosure
 
@@ -90,3 +90,7 @@ David reported the following personal browser checks. These are self-reported re
 This is VitePress with a shared Vue component. Local setup: `npm install`, `npm run docs:dev` to preview; `npm run docs:build` to check the site build. GitHub Actions deploys to GitHub Pages on `main`. The published A/B paths must be tested in a browser before claiming a successful deployment or full acceptance checks.
 
 **For Canvas:** Submit one direct link to this **Build A/B** record once both versions deploy and the team records the real student test. Only one teammate submits.
+
+## Additional design refinement — December 6
+
+David identified harsh contrast between the light hero banners and dark page backgrounds and requested complementary colors across both versions. AI-assisted styling changes introduced muted blue, slate and lavender tones in dark mode ([commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/3f6cf7bd9f5c77a9c18772c5dfa9bc44e2e638e7)). Live visual verification remains pending.
