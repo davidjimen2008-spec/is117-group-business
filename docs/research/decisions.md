@@ -1,6 +1,6 @@
 # Research → Decisions → Checks
 
-**State:** Proposals, not verified product outcomes. Provider descriptions cross-checked November 14, 2026; Wyzant via indexed source text, other two via opened pages. No user or prototype tests conducted.
+**State:** Provider descriptions cross-checked November 14, 2026; Wyzant via indexed source text, other two via opened pages. David reports self-testing both A/B prototypes; there is no outside-team usability test or interview recorded.
 
 | Finding (linked evidence) | Assumption / limitation | Proposed design decision | Planned verification | Result |
 | --- | --- | --- | --- | --- |
@@ -11,7 +11,7 @@
 ## Decision history
 
 - **Nov 14, 2026 — Initial research draft:** Chose a student-led, scheduled tutor-request workflow because it is narrow and comparable to the Wyzant example. This is a design hypothesis, not customer validation.
-- **Pending:** Peer issue → team response → linked documentation/code commit or PR → actual verification → reviewer retry → resolution. Do not mark complete until evidence exists.
+- **Pending:** The outside-team prototype task, response, linked improvement and same-reviewer retry remain outstanding in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3). Do not mark complete until evidence exists.
 
 ## Review checklist
 
@@ -22,7 +22,7 @@
 5. Record decision (implement, investigate, defer or decline), reasoning and linked change.
 6. Report the check performed and its observed outcome; request reviewer retry before closing accepted fixes.
 
-**No customer interviews, review outcomes or test passes have been recorded.**
+David's reported prototype checks and their limitations are documented in the [Build A/B record](/build/). No customer interviews or outside-team test results have been recorded.
 
 ## Additional source distinction
 
@@ -35,4 +35,5 @@ Wyzant offers both tutor-contact/request workflows and [Instant Book](https://su
 - **Implement:** Compare first-time and returning-learner hypothetical personas without presenting either as validated.
 - **Defer:** Automated guided matching, instant booking and repeat-booking implementation pending actual student input and a later planning/build milestone.
 - **Check performed:** Compared Shakti's committed Markdown and issue comments with the updated research/decision text; checked that claims remain labeled as inference and checks as planned. **Not** a prototype test or independent verification of Clemson/IVCC source contents.
-- **Pending:** Shakti's independent source verification and reviewer retry, plus David's personal confirmation of the proposed decision.
+- **Completed:** Shakti's AI-assisted documentation/source retry and the IVCC citation correction are documented in [issues #1 and #2](https://github.com/davidjimen2008-spec/is117-group-business/issues).
+- **Still pending:** Independent outside-team prototype feedback, a response, and same-reviewer retest in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3).

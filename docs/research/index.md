@@ -2,7 +2,7 @@
 
 **Research question:** How should a college-focused tutoring service help a student find a suitable tutor and request a session with clear expectations?
 
-**Scope:** One workflow: choose subject → inspect tutor details → request a time → receive confirmation. This is a proposed workflow, **not a built or tested feature**.
+**Scope:** The research proposed one workflow: choose subject → inspect tutor details → request a time → receive a clearly labeled pending receipt. Clickable A/B prototypes now implement a fictional-data demo of that task; they do not provide real tutor confirmation.
 
 **Method:** Desk review of three providers' own published descriptions, reviewed **November 14, 2026**. These are provider statements, not independent performance measurements. No real students were interviewed and no conversion or satisfaction results were measured.
 
@@ -45,7 +45,7 @@
 - Which details help someone choose a tutor? **Planned check:** compare two low-fidelity card designs with volunteer users; not yet conducted.
 - Is the requested session understandable as pending? **Planned check:** ask a peer to walk through a prototype; not yet conducted.
 
-See [decisions and verification plan](/research/decisions) and [review log](/review/).
+See [decisions and verification plan](/research/decisions), the [Build A/B demo](/build/), and [review log](/review/). David reports self-testing both versions; an outside-team test remains pending in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3).
 
 ## Source verification log — November 14, 2026
 
@@ -57,13 +57,13 @@ The AI assistant rechecked the three original provider pages (Wyzant was retriev
 | [Varsity Tutors: How We Operate](https://www.varsitytutors.com/how-we-operate) | Read provider page, especially the process section. | Education consultants help select tutors, tutor contacts student to arrange sessions, online learning platform described. | Self-reported service process; not evidence of effectiveness. |
 | [Tutor.com: FAQ](https://www.tutor.com/FAQ) | Read provider FAQ. | Institutional access, on-demand and scheduled sessions, browser-based classroom are described. | Self-reported service process; not evidence of customer preference. |
 
-**Correction/clarification:** Wyzant also describes an Instant Book option; our proposed *pending request* flow is a deliberate narrower design choice, not a claim that all competitors require manual confirmation. [Wyzant's scheduling help](https://support.wyzant.com/students-parents/lessons/how-do-i-schedule-a-lesson-with-my-tutor/) distinguishes suggested lesson requests from confirmed bookings. No mockups or user tests have been completed.
+**Correction/clarification:** Wyzant also describes an Instant Book option; our *pending request* flow is a deliberate narrower design choice, not a claim that all competitors require manual confirmation. [Wyzant's scheduling help](https://support.wyzant.com/students-parents/lessons/how-do-i-schedule-a-lesson-with-my-tutor/) distinguishes suggested lesson requests from confirmed bookings. The later A/B clickable prototypes and David's self-reported checks are documented in the [Build record](/build/); no outside-team test is recorded yet.
 
 ## Integration of Shakti's independent research — November 16, 2026 (Issue #2)
 
 Shakti contributed [her own research document](/research/shakti-contribution) in [commit 2387c89](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89), developed from [her separate research repository](https://github.com/Shakti2008/tutorconnect-group-business). This section integrates rather than duplicates the team's shared findings.
 
-**Project name:** The official shared documentation uses **Campus Tutor Connect**. “TutorConnect” in Shakti's original research is treated as a short working name for the same proposed concept; this is a documentation convention pending explicit team approval, not evidence of a team vote.
+**Project name:** The official shared documentation uses **Campus Tutor Connect**. David approved treating “TutorConnect” in Shakti's original research as a short working name for the same concept on November 16, 2026.
 
 ### Two additional adjacent references from Shakti
 

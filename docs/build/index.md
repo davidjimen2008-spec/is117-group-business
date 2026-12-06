@@ -24,7 +24,7 @@ Both versions use one shared Vue component, the same fictional dataset and JavaS
 | Clear sample records | Stored demo requests are cleared | **Implementation present; check pending** |
 | Keyboard: Tab, Shift+Tab, Enter, Space | Filters, tutor cards, slots and request usable with visible focus | **David: Tab and Enter passed A and B; other keys not reported** |
 | Phone-size screen | Responsive cards and form usable without sideways scrolling | **David: phone check passed A and B; device unspecified** |
-| Outside-team student test | A real participant completes same task in both builds | **Not yet completed** |
+| Outside-team feedback | A real participant tries both builds and explains the pending status | **One classmate reports trying A and seeing a demo request persist after refresh; B and status understanding were not reported** |
 
 ## David's hands-on verification — December 6, 2026
 
@@ -44,7 +44,7 @@ David reported the following personal browser checks. These are self-reported re
 
 **Result: 9/9 per version (18/18 total).** Device details, clear-storage test, completion times and outside-team feedback were not supplied. David also identified inconsistent sidebar navigation and requested that both prototypes retain the shared project menu; AI-assisted fixes were committed in [A](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c) and [B](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3). His reported navigation checks passed in both versions.
 
-## Comparison and proposed launch choice
+## Comparison and selected starting version
 
 | Criterion | A — Search-first | B — Guided shortlist |
 | --- | --- | --- |
@@ -59,21 +59,26 @@ David reported the following personal browser checks. These are self-reported re
 
 | Member | GitHub | Verified / proposed contribution |
 | --- | --- | --- |
-| David Jimenez | [@davidjimen2008-spec](https://github.com/davidjimen2008-spec) | Original shared repository/research, team naming and scope approvals. Connected-account AI assistance wrote and committed this initial A/B prototype and documentation; **do not describe the implementation as manually coded by David** without separate evidence. Proposed responsibility: UI design feedback and phone/keyboard tests, review Shakti's functionality. |
-| Shakti Anandkumar | [@Shakti2008](https://github.com/Shakti2008) | [Actual earlier research contribution](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89), plus documented AI-assisted review and citation correction. Proposed for this milestone: independently review the shared JavaScript behavior, request persistence and demo labels; commit any changes she makes. **No Build A/B implementation contribution is yet attributed to Shakti.** |
+| David Jimenez | [@davidjimen2008-spec](https://github.com/davidjimen2008-spec) | Team-reported: contributed about half of the “creating evidence” portion, shaped the layout, chose the website vibe and dynamic feel, selected A, and reported the 18 browser checks above. Connected-account AI assistance wrote and committed the initial A/B prototype and documentation; **do not infer manual coding ownership from the commit author.** |
+| Shakti Anandkumar | [@Shakti2008](https://github.com/Shakti2008) | Repository evidence: [committed distinct research](https://github.com/davidjimen2008-spec/is117-group-business/commit/2387c89) and documented AI-assisted review/citation correction. Team-reported: revised color contrast. **No Build A/B behavior implementation or independent prototype test is claimed.** |
 
 **AI use:** ChatGPT created a shared Vue component, two Markdown-based VitePress routes, documentation and navigation as a starting point. A team member must inspect the source, run the browser checks, report shortcomings and approve the final build before marking it reviewed. Do not misrepresent automated generation as manual coding.
 
-## Outside-team test & feedback record (complete only after a real test)
+## Outside-team test & feedback record — initial report
 
-- **Tester / date:** Not recorded yet
-- **Build A: steps taken, success/failure, completion time:** Not tested
-- **Build B: steps taken, success/failure, completion time:** Not tested
-- **After reload: same reference found?** Not tested
-- **Did tester understand Pending does not mean Confirmed?** Not tested
-- **Which did tester prefer and why?** Awaiting actual answer
-- **Keyboard and mobile checks / device:** David reported Tab/Enter and phone checks passed in both; outside-team results and device details pending
-- **Feedback decision (fix, investigate, defer, decline), owner, issue, commit, reviewer retry:** To be recorded if feedback warrants a change
+The report was supplied by David; the classmate's identity and test date were not provided. See the [reported feedback and response in issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3#issuecomment-7453896800).
+
+| Evidence | Actual report |
+| --- | --- |
+| Build A | The classmate tried A and reported that a demo request remained after refresh. The exact steps and reference were not supplied. |
+| Build B | Not reported; no result is claimed. |
+| Requested/Pending comprehension | Not reported; no result is claimed. |
+| Version preference | Not reported. |
+| Improvement feedback | The classmate wanted the background to feel more interesting, with subtle but important visuals. |
+| Team response | **Fix:** add restrained layered color accents to the shared prototype hero, preserving its existing palette. Implemented in `docs/.vitepress/theme/components/TutorFlow.vue`. |
+| Same-classmate retest | Not yet performed. Request a retest after this change is published; record the actual date and outcome before marking Improve complete. |
+
+David also reported Tab/Enter and phone checks passing in both builds; outside-team keyboard/mobile results and device details were not supplied.
 
 ### Existing research feedback carried forward
 
@@ -87,10 +92,12 @@ David reported the following personal browser checks. These are self-reported re
 - [Review 2 plan](/plan/)
 - [Research](/research/) · [Team research contribution record](/review/)
 
-This is VitePress with a shared Vue component. Local setup: `npm install`, `npm run docs:dev` to preview; `npm run docs:build` to check the site build. GitHub Actions deploys to GitHub Pages on `main`. The published A/B paths must be tested in a browser before claiming a successful deployment or full acceptance checks.
+This is VitePress with a shared Vue component. Local setup: `npm install`, `npm run docs:dev` to preview; `npm run docs:build` to check compilation. GitHub Actions deploys to GitHub Pages on `main`; the latest checked deployment succeeded on December 6, 2026. David's reported browser checks are above; the outside-team report and retest status are tracked in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3).
 
-**For Canvas:** Submit one direct link to this **Build A/B** record once both versions deploy and the team records the real student test. Only one teammate submits.
+**For Canvas:** Submit one direct link to this **Build A/B** record. Only one teammate submits.
 
 ## Additional design refinement — December 6
 
-David identified harsh contrast between the light hero banners and dark page backgrounds and requested complementary colors across both versions. AI-assisted styling changes introduced muted blue, slate and lavender tones in dark mode ([commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/3f6cf7bd9f5c77a9c18772c5dfa9bc44e2e638e7)). Live visual verification remains pending.
+David supplied the layout and overall visual direction; Shakti's reported contribution included revising color contrast. AI-assisted styling changes introducing muted blue, slate and lavender tones in dark mode were committed via David's account ([commit](https://github.com/davidjimen2008-spec/is117-group-business/commit/3f6cf7bd9f5c77a9c18772c5dfa9bc44e2e638e7)). The record does not attribute each code edit to a person; live visual verification of the final color adjustment remains pending.
+
+**Sitewide visual polish — December 6:** In response to David's direction that the pages felt too plain, the shared theme now adds a slow ambient gradient, gentle page/card/hero motion, stronger heading and link styling, and a custom tutor-card illustration on the home page. Motion is disabled for visitors who prefer reduced motion. The existing palette and page navigation remain intact; local browser previews covered Home, Research and Build A.

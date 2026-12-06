@@ -1,0 +1,251 @@
+:root {
+  --ct-lilac: #8b8cf7;
+  --ct-mint: #5dc5a9;
+  --ct-sky: #76a8f8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--vp-c-bg);
+}
+
+#app {
+  position: relative;
+  isolation: isolate;
+}
+
+#app::before {
+  position: fixed;
+  z-index: 0;
+  inset: -18%;
+  content: "";
+  pointer-events: none;
+  background-image:
+    radial-gradient(ellipse at 18% 22%, color-mix(in srgb, var(--ct-lilac) 17%, transparent), transparent 36%),
+    radial-gradient(ellipse at 82% 32%, color-mix(in srgb, var(--ct-sky) 14%, transparent), transparent 34%),
+    radial-gradient(ellipse at 55% 88%, color-mix(in srgb, var(--ct-mint) 13%, transparent), transparent 38%);
+  background-size: 100% 100%;
+  will-change: transform;
+  animation: ambient-drift 36s ease-in-out infinite alternate;
+}
+
+#app > .Layout {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.VPNavBar {
+  border-bottom: 1px solid color-mix(in srgb, var(--vp-c-divider) 65%, transparent);
+  background: color-mix(in srgb, var(--vp-c-bg) 86%, transparent);
+  backdrop-filter: blur(18px);
+}
+
+.VPNavBar .title {
+  letter-spacing: -0.035em;
+}
+
+.VPNavBarMenuLink,
+.VPSidebarItem .text {
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.VPNavBarMenuLink:hover {
+  transform: translateY(-1px);
+}
+
+.VPHero .container {
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
+.VPHero .name {
+  background: linear-gradient(110deg, var(--ct-lilac), var(--ct-sky) 54%, var(--ct-mint));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+}
+
+.VPHero .text {
+  max-width: 17ch;
+  letter-spacing: -0.05em;
+  line-height: 1.06;
+}
+
+.VPHero .tagline {
+  max-width: 48ch;
+}
+
+.VPHero .image-container {
+  width: clamp(210px, 34vw, 430px);
+  max-width: 100%;
+  animation: hero-float 7s ease-in-out infinite;
+}
+
+.VPHero .image-container img {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  filter: drop-shadow(0 28px 42px color-mix(in srgb, var(--vp-c-brand-1) 15%, transparent));
+}
+
+.VPHero .action .VPButton {
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.VPHero .action .VPButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px color-mix(in srgb, var(--vp-c-brand-1) 24%, transparent);
+}
+
+.VPFeature {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--vp-c-divider) 82%, transparent);
+  border-radius: 22px;
+  background: color-mix(in srgb, var(--vp-c-bg-soft) 86%, transparent);
+  box-shadow: 0 12px 34px color-mix(in srgb, var(--vp-c-brand-1) 5%, transparent);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+  animation: card-arrive 650ms both;
+}
+
+.VPFeature:nth-child(2) {
+  animation-delay: 90ms;
+}
+
+.VPFeature:nth-child(3) {
+  animation-delay: 180ms;
+}
+
+.VPFeature:nth-child(4) {
+  animation-delay: 270ms;
+}
+
+.VPFeature:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--vp-c-brand-1) 52%, var(--vp-c-divider));
+  box-shadow: 0 20px 46px color-mix(in srgb, var(--vp-c-brand-1) 12%, transparent);
+}
+
+.VPFeature .title {
+  letter-spacing: -0.025em;
+}
+
+.VPDoc .container {
+  animation: page-arrive 560ms ease-out both;
+}
+
+.vp-doc > h1 {
+  letter-spacing: -0.05em;
+}
+
+.vp-doc > h2 {
+  padding-bottom: 0.42em;
+  border-bottom: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 24%, var(--vp-c-divider));
+  letter-spacing: -0.035em;
+}
+
+.VPDoc .content a {
+  text-decoration-color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
+  text-underline-offset: 0.2em;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.VPDoc .content a:hover {
+  text-decoration-color: currentColor;
+}
+
+.VPDoc table {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--vp-c-brand-1) 6%, transparent);
+}
+
+.VPDoc table th {
+  background: color-mix(in srgb, var(--vp-c-brand-soft) 54%, var(--vp-c-bg-soft));
+}
+
+.VPDoc table tr {
+  transition: background-color 160ms ease;
+}
+
+.VPDoc table tbody tr:hover {
+  background: color-mix(in srgb, var(--vp-c-brand-soft) 20%, transparent);
+}
+
+.VPDoc :focus-visible,
+.VPNav :focus-visible,
+.VPSidebar :focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@keyframes ambient-drift {
+  from {
+    transform: translate3d(-1%, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(1%, -1%, 0) scale(1.04);
+  }
+}
+
+@keyframes hero-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes card-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .VPHero .text {
+    max-width: 14ch;
+  }
+
+  .VPHero .image-container {
+    width: clamp(210px, 58vw, 340px);
+    max-width: 340px;
+    margin-inline: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
