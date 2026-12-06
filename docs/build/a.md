@@ -1,6 +1,7 @@
 ---
 title: Build A — Search-first
-sidebar: false
+sidebar: true
+aside: false
 ---
 
 # Build A — Search-first tutor selection
