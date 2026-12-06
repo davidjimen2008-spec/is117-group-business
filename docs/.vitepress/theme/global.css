@@ -38,10 +38,14 @@ body {
   background: transparent;
 }
 
-.VPNavBar {
-  border-bottom: 1px solid color-mix(in srgb, var(--vp-c-divider) 65%, transparent);
+.VPNav {
   background: color-mix(in srgb, var(--vp-c-bg) 86%, transparent);
   backdrop-filter: blur(18px);
+}
+
+.VPNav .VPNavBar:not(.home) {
+  border-bottom: 1px solid color-mix(in srgb, var(--vp-c-divider) 65%, transparent);
+  background: transparent;
 }
 
 .VPNavBar .title {
