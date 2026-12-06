@@ -1,6 +1,7 @@
 ---
 title: Build B — Guided shortlist
-sidebar: false
+sidebar: true
+aside: false
 ---
 
 # Build B — Guided shortlist
