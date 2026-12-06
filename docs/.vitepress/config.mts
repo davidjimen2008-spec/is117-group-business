@@ -6,9 +6,9 @@ export default defineConfig({
   base: '/is117-group-business/',
   cleanUrls: true,
   themeConfig: {
-    nav: [{ text: 'Home', link: '/' }, { text: 'Research', link: '/research/' }, { text: 'Review', link: '/review/' }],
+    nav: [{ text: 'Home', link: '/' }, { text: 'Research', link: '/research/' }, { text: 'Plan', link: '/plan/' }, { text: 'Review', link: '/review/' }],
     sidebar: [
-      { text: 'Project', items: [{ text: 'Overview', link: '/' }, { text: 'Research', link: '/research/' }, { text: 'Decisions & Checks', link: '/research/decisions' }, { text: 'Review & Contributions', link: '/review/' }] }
+      { text: 'Project', items: [{ text: 'Overview', link: '/' }, { text: 'Research', link: '/research/' }, { text: 'Decisions & Checks', link: '/research/decisions' }, { text: 'Review 2 — Plan', link: '/plan/' }, { text: 'Review & Contributions', link: '/review/' }] }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/davidjimen2008-spec/is117-group-business' }]
   }
