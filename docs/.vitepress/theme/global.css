@@ -137,6 +137,60 @@ body {
   letter-spacing: -0.025em;
 }
 
+.VPHome {
+  position: relative;
+}
+
+.home-outline {
+  display: none;
+}
+
+@media (min-width: 1680px) {
+  .VPHome .home-outline {
+    position: absolute;
+    top: 13rem;
+    right: max(24px, calc((100vw - 1800px) / 2));
+    display: block;
+    width: 15rem;
+    padding-left: 1.25rem;
+    border-left: 1px solid var(--vp-c-divider);
+  }
+
+  .home-outline-title {
+    margin: 0 0 0.75rem;
+    color: var(--vp-c-text-1);
+    font-weight: 600;
+  }
+
+  .home-outline ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .home-outline a {
+    display: block;
+    padding: 0.35rem 0;
+    overflow: hidden;
+    color: var(--vp-c-text-2);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color 160ms ease;
+  }
+
+  .home-outline a:hover,
+  .home-outline a:focus-visible {
+    color: var(--vp-c-brand-1);
+  }
+
+  .home-outline a:focus-visible {
+    outline: 3px solid var(--vp-c-brand-1);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
 .VPDoc .container {
   animation: page-arrive 560ms ease-out both;
 }
