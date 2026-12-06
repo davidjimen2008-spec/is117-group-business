@@ -25,8 +25,23 @@ features:
     details: Explore the project plan, research, design decisions, improvement notes, and team review record.
 ---
 
-**Status (December 6, 2026):** Clickable A/B demo prototypes are available. Tutor profiles and times are fictional; requests remain **Requested / Pending** and are stored only in the visitor's browser. There is no live tutor service, server-side booking, or real confirmation.
+<nav class="home-outline" aria-label="On this page">
+  <p class="home-outline-title">On this page</p>
+  <ul>
+    <li><a href="#project-status">Project status</a></li>
+    <li><a href="#assignment-records">Assignment records</a></li>
+    <li><a href="#peer-review-status">Peer-review status</a></li>
+  </ul>
+</nav>
 
-**Assignment records:** [Plan](/plan/) · [Build A/B and selected version](/build/) · [Improve](/improve/) · [Team contributions and peer-review log](/review/)
+## Project status
 
-**Peer-review status:** [Issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) records partial feedback from one classmate on Build A. Build B feedback and the same-classmate retest are still pending.
+Clickable A/B demo prototypes are available. Tutor profiles and times are fictional; requests remain **Requested / Pending** and are stored only in the visitor's browser. There is no live tutor service, server-side booking, or real confirmation.
+
+## Assignment records
+
+[Plan](/plan/) · [Build A/B and selected version](/build/) · [Improve](/improve/) · [Team contributions and peer-review log](/review/)
+
+## Peer-review status
+
+[Issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) records partial feedback from one classmate on Build A. Build B feedback and the same-classmate retest are still pending.
