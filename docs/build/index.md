@@ -10,6 +10,20 @@
 
 Both versions use one shared Vue component, the same fictional dataset and JavaScript `localStorage` storage. They have separate customer starting flows, but share the selection, request, receipt and history functionality. **All tutors, schedules, qualifications and requests are fictional.** No real booking, payments, accounts, messaging, AI matching or tutor confirmations exist.
 
+## Booking workflows at a glance
+
+| Step | A — Search-first | B — Guided shortlist |
+| --- | --- | --- |
+| 1 | Choose subject | Choose subject and learning goal |
+| 2 | ↓ Compare matching tutors | ↓ Explore rule-ordered shortlist |
+| 3 | ↓ Select tutor and time | ↓ Select tutor and time |
+| 4 | ↓ Create pending request | ↓ Create pending request |
+| 5 | ↓ Reload and find reference | ↓ Reload and find reference |
+
+::: tip Design choice
+A minimizes steps; B adds guidance. Both share the same fictional data and browser storage.
+:::
+
 ## Same user task and acceptance checks
 
 **Task for a student outside our team:** “You need a calculus tutor. Try each version to request a sample session for a time you choose. Reload the page, then find the same reference number and explain whether the session is confirmed.” Give the task without coaching.
@@ -42,7 +56,7 @@ David reported the following personal browser checks. These are self-reported re
 | Tab and Enter navigation | Passed | Passed |
 | Shared navigation menu | Passed | Passed |
 
-**Result: 9/9 per version (18/18 total).** Device details, clear-storage test, completion times and outside-team feedback were not supplied. David also identified inconsistent sidebar navigation and requested that both prototypes retain the shared project menu; AI-assisted fixes were committed in [A](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c) and [B](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3). His reported navigation checks passed in both versions.
+**Result: 9/9 per version (18/18 total).** Device details, clear-storage test, completion times and complete outside-team task results were not supplied. David also identified inconsistent sidebar navigation and requested that both prototypes retain the shared project menu; AI-assisted fixes were committed in [A](https://github.com/davidjimen2008-spec/is117-group-business/commit/f92bebeab18bd196e0d1ddaa4efb7bb37aa0967c) and [B](https://github.com/davidjimen2008-spec/is117-group-business/commit/0463ce361665ece90a473aa48c5a62f0e7275ee3). His reported navigation checks passed in both versions.
 
 ## Comparison and selected starting version
 
@@ -53,7 +67,7 @@ David reported the following personal browser checks. These are self-reported re
 | Scope | Narrow direct filter | Extra selection and sample ordering rule |
 | Reused code | Same tutor data, selection, requests, history | Same tutor data, selection, requests, history |
 
-**David's preferred launch choice: A (confirmed December 6).** I preferred Version A because its search-first approach allows students to find tutors directly without completing additional steps. Both versions passed my functionality tests, but Version A provides a simpler and more straightforward experience. This is David's personal preference; outside-team feedback and Shakti's agreement remain pending.
+**David's preferred launch choice: A (confirmed December 6).** I preferred Version A because its search-first approach allows students to find tutors directly without completing additional steps. Both versions passed my functionality tests, but Version A provides a simpler and more straightforward experience. This is David's personal preference; Mishal's external documentation review also preferred A for students who know their subject; this is not a hands-on test. Shakti's agreement is not recorded here.
 
 ## Division of work and disclosure
 
@@ -93,6 +107,10 @@ David also reported Tab/Enter and phone checks passing in both builds; outside-t
 - [Research](/research/) · [Team research contribution record](/review/)
 
 This is VitePress with a shared Vue component. Local setup: `npm install`, `npm run docs:dev` to preview; `npm run docs:build` to check compilation. GitHub Actions deploys to GitHub Pages on `main`; the latest checked deployment succeeded on December 6, 2026. David's reported browser checks are above; the outside-team report and retest status are tracked in [issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3).
+
+::: details External documentation review — December 7
+Mishal Khurshid reviewed eight pages with AI assistance and understood the two flows and pending status. Booking controls, browser storage and mobile responsiveness were not independently verified. [Issue #7](https://github.com/davidjimen2008-spec/is117-group-business/issues/7).
+:::
 
 **For Canvas:** Submit one direct link to this **Build A/B** record. Only one teammate submits.
 
