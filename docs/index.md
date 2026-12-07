@@ -3,7 +3,7 @@ layout: home
 hero:
   name: Campus Tutor Connect
   text: Find help. Move forward.
-  tagline: Compare two thoughtful ways to find a tutor and request a sample session. Clear next steps, no guesswork.
+  tagline: For college students seeking tutoring — compare sample tutors by subject and request a demo session.
   image:
     src: /tutor-connect-hero.svg
     alt: Floating tutor profile cards beside a sample session request.
@@ -44,4 +44,4 @@ features:
 
 ## Peer-review status
 
-[Issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) records partial feedback from one classmate on Build A. Build B feedback and the same-classmate retest are still pending.
+[Issue #3](https://github.com/davidjimen2008-spec/is117-group-business/issues/3) records partial feedback from one classmate on Build A. Mishal Khurshid's December 7 AI-assisted documentation review preferred A for students who know their subject. Independent hands-on verification and the same-reviewer retry remain unverified. See [external review issue #7](https://github.com/davidjimen2008-spec/is117-group-business/issues/7).
